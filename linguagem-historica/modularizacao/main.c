@@ -1,4 +1,3 @@
-/* Temas 24 e 25 - Modularizacao e compilacao separada (C89) */
 #include <stdio.h>
 #include "matematica.h"
 #include "geometria.h"

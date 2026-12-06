@@ -1,4 +1,3 @@
-/* Tema 26 - Polimorfismo (C89): coercao, parametrico via void*, subtipo emulado com tabela de funcoes */
 #include <stdio.h>
 #include <stdlib.h>
 

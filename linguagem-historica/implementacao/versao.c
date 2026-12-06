@@ -1,5 +1,4 @@
-/* Tema 3 - Implementacao: a LINGUAGEM (padrao) vs a IMPLEMENTACAO (gcc, clang...).
- * Compilar: gcc -std=c89 -pedantic -Wall -Wextra versao.c -o versao */
+/* Compilar: gcc -std=c89 -pedantic -Wall -Wextra versao.c -o versao */
 #include <stdio.h>
 
 int main(void)

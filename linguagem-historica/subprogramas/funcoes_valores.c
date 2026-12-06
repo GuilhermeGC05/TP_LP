@@ -1,4 +1,3 @@
-/* Tema 20 - Funcoes como valores (C89): ponteiros para funcao; SEM closures nem funcoes anonimas */
 #include <stdio.h>
 #include <stdlib.h>
 

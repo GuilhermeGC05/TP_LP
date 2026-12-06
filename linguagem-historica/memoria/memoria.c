@@ -1,4 +1,4 @@
-/* Tema 13 - Gerenciamento de memoria (C89): pilha, heap, malloc/free manual */
+
 #include <stdio.h>
 #include <stdlib.h>
 

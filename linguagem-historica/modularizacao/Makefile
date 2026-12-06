@@ -1,8 +1,8 @@
 CFLAGS = -std=c89 -pedantic -Wall -Wextra
 OBJS = main.o matematica.o geometria.o
-prog: $(OBJS)                    # LIGACAO: junta os objetos
+prog: $(OBJS)                    
 	$(CC) $(OBJS) -o prog
-%.o: %.c                         # COMPILACAO SEPARADA: cada .c vira .o sozinho
+%.o: %.c                         
 	$(CC) $(CFLAGS) -c $< -o $@
 run: prog
 	./prog

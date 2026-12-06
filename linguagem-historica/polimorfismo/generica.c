@@ -1,4 +1,3 @@
-/* Tema 27 - Programacao generica (C89): macros e void*. NAO ha generics/templates. */
 #include <stdio.h>
 #include <stddef.h>
 

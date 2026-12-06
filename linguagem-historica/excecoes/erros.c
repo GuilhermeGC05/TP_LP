@@ -1,4 +1,3 @@
-/* Tema 29 - Tratamento de erros (C89): codigos de retorno, errno, setjmp/longjmp, assert */
 #include <assert.h>
 #include <errno.h>
 #include <setjmp.h>
@@ -10,7 +9,7 @@ static jmp_buf ponto;
 
 static int divide(int a, int b)
 {
-    if (b == 0) longjmp(ponto, 1);          /* "lanca": salta para o setjmp, SEM desfazer recursos intermediarios */
+    if (b == 0) longjmp(ponto, 1);          
     return a / b;
 }
 

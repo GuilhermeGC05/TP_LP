@@ -1,4 +1,3 @@
-/* Tema 7 - Tipos primitivos (C89). Comparar com: bool, int, char, double em C++ */
 #include <stdio.h>
 #include <limits.h>
 #include <float.h>

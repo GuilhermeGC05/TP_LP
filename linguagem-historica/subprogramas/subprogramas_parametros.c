@@ -1,4 +1,3 @@
-/* Temas 17 e 18 - Subprogramas e parametros (C89) */
 #include <stdio.h>
 #include <stdarg.h>
 

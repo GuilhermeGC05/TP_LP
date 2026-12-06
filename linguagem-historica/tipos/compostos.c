@@ -1,4 +1,3 @@
-/* Tema 9 - Tipos compostos (C89): produto cartesiano, uniao, mapeamento, recursivo */
 #include <stdio.h>
 
 struct Ponto { double x; double y; };                 /* produto cartesiano */

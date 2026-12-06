@@ -1,4 +1,3 @@
-/* Tema 16 - Expressoes x comandos (C89): o que produz valor? */
 #include <stdio.h>
 
 int main(void)

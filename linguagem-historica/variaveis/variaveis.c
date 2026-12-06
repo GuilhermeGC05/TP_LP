@@ -1,4 +1,3 @@
-/* Tema 12 - Variaveis e constantes (C89) */
 #include <stdio.h>
 
 #define MAX 5                   /* constante simbolica: substituicao textual do pre-processador (sem tipo, sem escopo) */
@@ -27,7 +26,6 @@ int main(void)
     printf("soma_acumulada(1)=%d\n", soma_acumulada(1));
     printf("soma_acumulada(2)=%d\n", soma_acumulada(2));
     printf("soma_acumulada(3)=%d\n", soma_acumulada(3));
-    /* Modificar 'c' por um cast de ponteiro e comportamento indefinido; ler variavel nao inicializada
-       tambem (valor indeterminado). O compilador NAO e obrigado a avisar. */
+
     return 0;
 }

@@ -1,4 +1,3 @@
-/* Tema 19 - Passagem de parametros (C89): SEMPRE por valor (copia) */
 #include <stdio.h>
 
 struct Grande { int dados[4]; };

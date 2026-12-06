@@ -1,4 +1,3 @@
-/* Tema 5 - Identificadores e amarracoes (C89) */
 #include <stdio.h>
 
 extern int contador;          /* DECLARACAO: diz que existe, nao aloca */
@@ -15,7 +14,6 @@ int main(void)
     printf("_valor=%d Valor=%d VALOR=%d\n", _valor, Valor, VALOR);
     printf("contador=%d soma(2,3)=%d\n", contador, soma(2, 3));
     printf("x=%g (tipo double, escrito pelo programador: C nao infere tipos)\n", x);
-    /* C89: so 31 caracteres iniciais sao significativos p/ identificadores internos
-       e 6 (sem distincao de maiusculas) para externos -> restricao herdada de linkers antigos. */
+   
     return 0;
 }

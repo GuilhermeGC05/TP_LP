@@ -1,4 +1,3 @@
-/* Tema 8 - Representacao dos tipos (C89): bytes de int e float, endianness, wrap-around */
 #include <stdio.h>
 #include <string.h>
 #include <limits.h>

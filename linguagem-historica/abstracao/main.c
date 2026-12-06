@@ -1,4 +1,3 @@
-/* Temas 21-23 - TAD e encapsulamento em C: tipo opaco + funcoes */
 #include <stdio.h>
 #include "pilha.h"
 

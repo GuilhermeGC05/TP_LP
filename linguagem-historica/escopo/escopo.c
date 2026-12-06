@@ -1,7 +1,6 @@
-/* Tema 6 - Escopo estatico (lexico) em C89 */
 #include <stdio.h>
 
-int x = 1;                                  /* escopo de arquivo (global) */
+int x = 1;                                  
 
 void imprime(void) { printf("imprime: x = %d  (usa o x GLOBAL)\n", x); }
 

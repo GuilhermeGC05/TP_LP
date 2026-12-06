@@ -1,11 +1,9 @@
-/* Tema 15 - Comandos (C89): selecao, iteracao, desvio */
 #include <stdio.h>
 
 int main(void)
 {
     int i, soma = 0, n = 3;
 
-    /* selecao (o aviso -Wimplicit-fallthrough abaixo e ESPERADO: o C89 nao tem como marcar fallthrough intencional) */
     if (n > 2) printf("n > 2\n"); else printf("n <= 2\n");
     switch (n) {
     case 3: printf("case 3 ... ");     /* sem break: CAI para o proximo case (fallthrough) */
@@ -13,7 +11,6 @@ int main(void)
     default: printf("default\n");
     }
 
-    /* iteracao */
     for (i = 1; i <= 4; i++) soma += i;
     printf("for: soma=%d\n", soma);
     i = 3;

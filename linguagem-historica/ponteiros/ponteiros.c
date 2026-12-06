@@ -1,4 +1,3 @@
-/* Tema 11 - Ponteiros (C89) */
 #include <stdio.h>
 
 int dobra(int x) { return 2 * x; }
