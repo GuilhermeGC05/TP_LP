@@ -1,0 +1,4 @@
+a -> 1
+b -> 2
+app::contador=10 i=42 d=3.14 s=ola
+Inferencia: o tipo ainda e fixado na compilacao, apenas nao precisa ser escrito.

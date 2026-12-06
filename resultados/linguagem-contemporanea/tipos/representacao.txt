@@ -1,0 +1,6 @@
+int 1       : 10 00 00 00
+int -1      : ff ff ff ff
+float 1.0f  : 00 00 80 3f
+endianness: little
+bits de 1.0f = 0x3f800000
+UINT32_MAX + 1 = 0 (wrap definido). Overflow de int continua UB.

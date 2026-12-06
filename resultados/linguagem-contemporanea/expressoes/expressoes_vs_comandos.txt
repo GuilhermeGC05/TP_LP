@@ -1,0 +1,4 @@
+y=6 z=6
+nivel (const, via lambda imediata) = medio
+condicional: maior
+int tem 4 bytes (ramo escolhido na compilacao)

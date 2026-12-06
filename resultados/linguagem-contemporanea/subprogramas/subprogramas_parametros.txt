@@ -1,0 +1,5 @@
+potencia(5)=25 potencia(2,10)=1024
+largura=120 borda=0 titulo=relatorio
+soma_todos(1,2,3)=6 ; (1,2.5)=3.5
+imprime(int) 1
+imprime(double) 1.5

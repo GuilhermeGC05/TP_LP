@@ -1,0 +1,4 @@
+ola (procedimento = funcao void)
+quadrado(5)=25   (5 e o parametro REAL/argumento)
+potencia(2,10)=1024  (correspondencia apenas POSICIONAL)
+media(3,10,20,30)=20

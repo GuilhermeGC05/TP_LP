@@ -1,0 +1,8 @@
+int 1       : 01 00 00 00
+int -1      : ff ff ff ff
+float 1.0f  : 00 00 80 3f
+endianness: little-endian
+complemento de dois? sim (C89 deixa a representacao com sinal a cargo da implementacao)
+bits de 1.0f = 0x3f800000 (IEEE 754 binary32 seria 0x3f800000)
+UINT_MAX + 1 = 0  (unsigned: wrap-around DEFINIDO pelo padrao)
+INT_MAX = 2147483647 ; INT_MAX + 1 seria comportamento INDEFINIDO (nao executado aqui)

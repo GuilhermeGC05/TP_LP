@@ -1,0 +1,4 @@
+circulo: area=3.14159
+retangulo: area=6
+coercao: d=3 ; 1/2=0 ; 1/2.0=0.5
+qsort: 1 2 3

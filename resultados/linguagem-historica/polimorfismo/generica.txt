@@ -1,0 +1,3 @@
+MAX(3,4)=4 MAX(1.5,2.5)=2.5 (funciona p/ qualquer tipo comparavel)
+MAX(i++,0): m=2 i=3  (esperado m=1 i=2)
+troca: p=2 q=1 a=2.5 b=1.5

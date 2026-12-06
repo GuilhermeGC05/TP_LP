@@ -1,0 +1,4 @@
+empilha 3: recusado (cheia): invariante protegido
+desempilhou 2, tamanho=1
+saldo=50
+auditoria le saldo_ privado: 50

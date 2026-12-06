@@ -1,0 +1,18 @@
+linguagem-historica/subprogramas/passagem.c: In function 'zera':
+linguagem-historica/subprogramas/passagem.c:12:108: warning: 'sizeof' on array function parameter 'v' will return size of 'int *' [-Wsizeof-array-argument]
+   12 |     printf("  dentro de zera: sizeof(v) = %lu (tamanho do ponteiro, nao do vetor)\n", (unsigned long)sizeof(v));
+      |                                                                                                            ^
+linguagem-historica/subprogramas/passagem.c:9:15: note: declared here
+    9 | void zera(int v[], int n)                                            /* v e, na verdade, int* */
+      |           ~~~~^~~
+linguagem-historica/subprogramas/passagem.c: In function 'modifica_struct':
+linguagem-historica/subprogramas/passagem.c:16:36: warning: parameter 'g' set but not used [-Wunused-but-set-parameter]
+   16 | void modifica_struct(struct Grande g) { g.dados[0] = 99; }          /* struct inteira e COPIADA */
+      |                      ~~~~~~~~~~~~~~^
+apos troca_valor: x=1 y=2
+apos troca_ptr  : x=2 y=1
+vetor de 12 bytes em main
+  dentro de zera: sizeof(v) = 8 (tamanho do ponteiro, nao do vetor)
+apos zera: v = 0 0 0 (vetor e 'passado por referencia' por decaimento)
+struct por valor : g.dados[0]=1
+struct por ptr   : g.dados[0]=99

@@ -1,0 +1,6 @@
+circulo: area=3.14159
+retangulo: area=6
+dobro(21)=42 dobro(1.5)=3
+mostra(int) 1
+mostra(double) 1.5
+coercao: d=3

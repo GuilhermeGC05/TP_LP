@@ -1,0 +1,7 @@
+Ponto(1.5, 2.5) tuple=(7,sete)
+variant guarda: 2.5
+acesso errado ao variant detectado: std::get: wrong index for variant
+arr.at(1)=20 idade[rui]=31
+at(5): fora dos limites detectado
+optional vazio? true
+lista: 1 2

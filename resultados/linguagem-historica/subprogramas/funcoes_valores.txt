@@ -1,0 +1,4 @@
+aplica(soma,3,4)=7 aplica(mult,3,4)=12
+qsort desc: 5 4 3 1 1
+closure manual (k=10): 15
+closure manual (k=100, ambiente compartilhado por ponteiro): 105

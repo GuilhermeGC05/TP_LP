@@ -1,0 +1,17 @@
+linguagem-historica/expressoes/comandos.c: In function 'main':
+linguagem-historica/expressoes/comandos.c:11:13: warning: this statement may fall through [-Wimplicit-fallthrough=]
+   11 |     case 3: printf("case 3 ... ");     /* sem break: CAI para o proximo case (fallthrough) */
+      |             ^~~~~~~~~~~~~~~~~~~~~
+linguagem-historica/expressoes/comandos.c:12:5: note: here
+   12 |     case 4: printf("case 4\n"); break;
+      |     ^~~~
+n > 2
+case 3 ... case 4
+for: soma=10
+while i=3
+while i=2
+while i=1
+do-while executa ao menos 1 vez
+i=0
+i=2
+goto limpeza: forma classica de liberar recursos em C

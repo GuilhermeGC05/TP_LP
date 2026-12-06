@@ -1,0 +1,6 @@
+op(3,4)=7
+op(3,4) apos trocar=12
+sort desc: 5 4 3 1 1
+captura por valor=15 ; por referencia=105
+c1()=3 c2()=1 (cada closure tem seu estado)
+generica(1,2)=3 generica(1.5,2)=3.5

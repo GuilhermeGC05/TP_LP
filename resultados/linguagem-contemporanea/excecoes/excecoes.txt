@@ -1,0 +1,7 @@
+tentando 10/0...
+  abre recurso em divide
+  fecha recurso em divide (destrutor roda no desempilhamento)
+capturado ErroNegocio: divisao por zero
+stoi invalido: stoi
+stoi fora de faixa: stoi
+converte("42")=42 ; converte("x") tem valor? false

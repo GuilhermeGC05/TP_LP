@@ -1,0 +1,5 @@
+fopen falhou: errno=2 (No such file or directory)
+strtol: overflow sinalizado por errno=ERANGE (n=9223372036854775807)
+tentando 10/0...
+recuperado via longjmp (nenhum destrutor/limpeza automatica)
+Ignorar o valor de retorno nao gera erro: o erro some silenciosamente.

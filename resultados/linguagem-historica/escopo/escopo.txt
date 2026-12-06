@@ -1,0 +1,7 @@
+main: x = 10
+bloco interno: x = 20
+bloco mais interno: x = 30
+main apos blocos: x = 10
+chamador: x local = 2
+imprime: x = 1  (usa o x GLOBAL)
+contador() = 3

@@ -1,0 +1,6 @@
+int   : 4 bytes, [-2147483648, 2147483647]
+long  : 8 bytes, [-9223372036854775808, 9223372036854775807]
+char  : 1 byte, [-128, 127], char e COM sinal (definido pela implementacao)
+double: 8 bytes, DBL_MAX=1.79769e+308, DBL_EPSILON=2.22045e-16
+(3>2) = 1 ; sizeof(3>2) = 4  (tipo int)
+sizeof('a') = 4  (em C, constante de caractere tem tipo int)

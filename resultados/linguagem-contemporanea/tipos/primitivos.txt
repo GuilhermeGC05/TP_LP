@@ -1,0 +1,7 @@
+int   : 4 bytes, [-2147483648, 2147483647]
+int32_t (largura FIXA): 4 bytes
+char e signed? true (ainda definido pela implementacao)
+double: 8 bytes, max=1.79769e+308, eps=2.22045e-16
+(3>2) = true ; sizeof(3>2) = 1 (tipo bool)
+sizeof('a') = 1 (em C++, 'a' tem tipo char)
+char8_t=1 char16_t=2 char32_t=4 nullptr_t=8

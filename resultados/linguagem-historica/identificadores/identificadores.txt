@@ -1,0 +1,3 @@
+_valor=1 Valor=2 VALOR=3
+contador=10 soma(2,3)=5
+x=3 (tipo double, escrito pelo programador: C nao infere tipos)
