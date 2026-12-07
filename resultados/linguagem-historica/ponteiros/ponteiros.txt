@@ -1,0 +1,6 @@
+*p=10 *(p+2)=30 p[3]=40
+(p+1)-p = 1 elemento(s); em bytes = 4
+sizeof(int*)=8
+via void*: 5
+fp(21)=42
+p == NULL? sim  (desreferenciar seria comportamento indefinido)

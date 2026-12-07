@@ -1,0 +1,11 @@
+linguagem-historica/expressoes/expressoes.c: In function 'main':
+linguagem-historica/expressoes/expressoes.c:37:62: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+   37 |     printf("(-1 < 1u) = %d  (-1 vira unsigned grande!)\n", s < u);
+      |                                                              ^
+7/2=3 7%2=1 7/2.0=3.5
+-7/2=-3 -7%2=-1 (em C89 o arredondamento de / com negativos e definido pela implementacao)
+(3<4)=1
+curto-circuito: f | r=1
+a=3 b=5 c=4 max(a,b)=5
+ordem de avaliacao de f()+g(): f g -> 3 (a ordem impressa depende do compilador)
+(-1 < 1u) = 0  (-1 vira unsigned grande!)

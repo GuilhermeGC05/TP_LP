@@ -1,0 +1,2 @@
+abs(-3)=3 labs(-3L)=3 fabs(-3.5)=3.5
+1+2=3 1+2.5=3.5 (operador nativo sobrecarregado pela propria linguagem)

@@ -1,0 +1,4 @@
+c=7 MAX=5 v[2]=10 a=1 global=100
+soma_acumulada(1)=1
+soma_acumulada(2)=3
+soma_acumulada(3)=6

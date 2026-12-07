@@ -1,0 +1,4 @@
+__STDC_VERSION__ nao definido -> C89/C90 (ISO/IEC 9899:1990)
+Implementacao: GCC/compatível 13.3
+sizeof(int)=4 sizeof(long)=8 sizeof(void*)=8
+Estrategia: compilacao AOT (fonte -> objeto -> executavel nativo)

@@ -1,0 +1,4 @@
+Compilado como C++
+sizeof('a')    = 1
+sizeof(1 == 1) = 1
+vetor de n=3 elementos: valido em C++

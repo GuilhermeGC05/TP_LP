@@ -1,0 +1,6 @@
+troca_ref: x=2 y=1
+por_valor(r)           -> copias=1 movs=0
+por_ref_const(r)       -> copias=1 movs=0
+por_valor(std::move(r))-> copias=1 movs=1
+por_rvalue(std::move(r))-> copias=1 movs=1
+apos move: v.size()=0 v2.size()=1000 (v ficou em estado valido mas nao especificado)

@@ -1,0 +1,12 @@
+linguagem-contemporanea/expressoes/expressoes.cpp: In function 'int main()':
+linguagem-contemporanea/expressoes/expressoes.cpp:30:39: warning: comparison of integer expressions of different signedness: 'int' and 'unsigned int' [-Wsign-compare]
+   30 |     std::cout << "(-1 < 1u) = " << (s < u) << " (mesma armadilha de C; o compilador pode avisar com -Wsign-compare)\n";
+      |                                     ~~^~~
+7/2=3 7%2=1 7/2.0=3.5
+-7/2=-3 -7%2=-1 (truncamento em direcao a zero e garantido desde C++11)
+(3<4)=true (tipo bool)
+curto-circuito: f | r=true
+a=3 b=5 c=4 max=5
+cadeia << (ordem garantida desde C++17): f 1 g 2
+(-1 < 1u) = false (mesma armadilha de C; o compilador pode avisar com -Wsign-compare)
+std::cmp_less(-1, 1u) = true (C++20: comparacao segura entre inteiros com e sem sinal)

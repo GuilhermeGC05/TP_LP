@@ -1,0 +1,4 @@
+Compilado como C
+sizeof('a')    = 4
+sizeof(1 == 1) = 4
+n=3: em C89, 'int v[n]' seria erro (n nao e expressao constante)

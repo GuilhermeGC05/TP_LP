@@ -1,0 +1,5 @@
+__cplusplus = 202002 (202002L = C++20)
+Implementacao: GCC/compativel 13.3
+sizeof(int)=4 sizeof(long)=8 sizeof(void*)=8
+fatorial(10) = 3628800 (constexpr, resolvido na compilacao)
+Estrategia: compilacao AOT + templates/constexpr (metaprogramacao em compile time)

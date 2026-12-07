@@ -1,0 +1,6 @@
+a="ola mundo" strlen=9 sizeof=16
+mutado: Ola mundo | literal: literal
+"ação": strlen=6 BYTES, sizeof=7 (inclui '\0'); bytes: 61 c3 a7 c3 a3 6f
+copia truncada: abcdefg
+strcmp("abc","abd") = <0
+Comparar com == compararia ENDERECOS, nao conteudo.

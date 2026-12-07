@@ -1,0 +1,6 @@
+y=6 z=6
+condicional: maior
+lido 3
+lido 2
+lido 1
+virgula: z=12 x=6

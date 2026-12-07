@@ -1,0 +1,8 @@
+*(p+2)=30 (ponteiros crus continuam existindo em C++)
+x apos soma_um = 6
+unique_ptr = 42
+apos move, u e nulo? true
+shared use_count = 2
+optional tem valor? false
+soma via span = 6
+fp(21)=42

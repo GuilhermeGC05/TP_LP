@@ -1,0 +1,3 @@
+empilha 3: recusado (cheia): invariante protegido
+desempilhou 2, tamanho=1
+topo=-5 (invariante 0<=topo<=3 violado; proxima operacao teria comportamento indefinido)

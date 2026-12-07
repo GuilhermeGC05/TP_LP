@@ -1,0 +1,5 @@
+N=2000000
+qsort    : 341.678 ms
+std::sort: 171.338 ms
+resultados iguais? true
+razao qsort/std::sort = 1.99417

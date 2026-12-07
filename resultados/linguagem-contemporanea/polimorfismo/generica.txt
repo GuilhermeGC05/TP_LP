@@ -1,0 +1,4 @@
+maximo(i++,0): m=1 i=2 (correto: m=1 i=2)
+maximo(1.5,2.5)=2.5
+Pilha<int>.pop()=2 Pilha<string>.pop()=a
+swap: p=2 q=1

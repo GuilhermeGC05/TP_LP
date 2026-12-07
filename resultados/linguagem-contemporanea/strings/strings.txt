@@ -1,0 +1,7 @@
+a="Ola mundo" size=9
+"ação": size=6 BYTES (std::string nao e Unicode-aware)
+u8string size=6 unidades de codigo UTF-8
+find("mun")=4 substr(4)=mundo
+"abc"==std::string("abc") -> true (== compara conteudo)
+view: Ola mundo (size=9)
+view: literal (size=7)

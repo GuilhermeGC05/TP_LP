@@ -1,0 +1,3 @@
+global @0x55ffb1759010 | pilha @0x7ffe62c73974 | heap @0x55ffe44312a0 (enderecos variam: ASLR)
+v[4] apos realloc = 4
+liberado manualmente; esquecer free = vazamento, free duplo = comportamento indefinido

@@ -1,0 +1,5 @@
+matematica::soma(2,3)=5 geometria::soma(2,3)=1005 area_quadrado(5)=25
+--- simbolos de matematica.o (name mangling embute o namespace) ---
+0000000000000017 T matematica::soma(int, int)
+000000000000002f T matematica::quadrado(int)
+0000000000000000 t (anonymous namespace)::multiplica(int, int)

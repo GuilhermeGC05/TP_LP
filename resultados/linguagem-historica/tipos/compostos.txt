@@ -1,0 +1,6 @@
+Ponto(1.5, 2.5) sizeof=16
+v[1]=20 sizeof(v)=12
+Valor int  = 7
+Valor real = 2.5
+uniao float 1.0f lida como int = 0x3f800000 (depende da implementacao em C89)
+lista: 1 2

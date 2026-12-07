@@ -1,0 +1,114 @@
+##### C: acessar campo de tipo opaco (deve FALHAR ao compilar)
+erro_acesso.c: In function 'main':
+erro_acesso.c:6:18: error: invalid use of incomplete typedef 'Pilha'
+    6 |     return (int)p->topo;     /* erro: dereferencing pointer to incomplete type */
+      |                  ^~
+##### C++: acessar membro privado (deve FALHAR ao compilar)
+erro_acesso.cpp: In function 'int main()':
+erro_acesso.cpp:5:31: error: 'std::vector<int> Pilha::dados_' is private within this context
+    5 |     return static_cast<int>(p.dados_.size());   // erro: 'dados_' is private within this context
+      |                               ^~~~~~
+In file included from erro_acesso.cpp:2:
+pilha.hpp:22:22: note: declared private here
+   22 |     std::vector<int> dados_;
+      |                      ^~~~~~
+##### C++: concept violado (deve FALHAR ao compilar)
+linguagem-contemporanea/polimorfismo/erro_concept.cpp: In function 'int main()':
+linguagem-contemporanea/polimorfismo/erro_concept.cpp:5:27: error: no matching function for call to 'maximo(Sem_ordem, Sem_ordem)'
+    5 | int main() { return maximo(Sem_ordem{}, Sem_ordem{}) , 0; }
+      |                     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+linguagem-contemporanea/polimorfismo/erro_concept.cpp:3:37: note: candidate: 'template<class T>  requires  totally_ordered<T> T maximo(T, T)'
+    3 | template <std::totally_ordered T> T maximo(T a, T b) { return a > b ? a : b; }
+      |                                     ^~~~~~
+linguagem-contemporanea/polimorfismo/erro_concept.cpp:3:37: note:   template argument deduction/substitution failed:
+linguagem-contemporanea/polimorfismo/erro_concept.cpp:3:37: note: constraints not satisfied
+In file included from linguagem-contemporanea/polimorfismo/erro_concept.cpp:2:
+/usr/include/c++/13/concepts: In substitution of 'template<class T>  requires  totally_ordered<T> T maximo(T, T) [with T = Sem_ordem]':
+linguagem-contemporanea/polimorfismo/erro_concept.cpp:5:27:   required from here
+/usr/include/c++/13/concepts:294:15:   required for the satisfaction of '__weakly_eq_cmp_with<_Tp, _Tp>' [with _Tp = Sem_ordem]
+/usr/include/c++/13/concepts:304:13:   required for the satisfaction of 'equality_comparable<_Tp>' [with _Tp = Sem_ordem]
+/usr/include/c++/13/concepts:333:13:   required for the satisfaction of 'totally_ordered<T>' [with T = Sem_ordem]
+/usr/include/c++/13/concepts:295:4:   in requirements with 'std::remove_reference_t<_Tp>& __t', 'std::remove_reference_t<_Up>& __u' [with _Tp = Sem_ordem; _Up = Sem_ordem]
+/usr/include/c++/13/concepts:296:17: note: the required expression '(__t == __u)' is invalid
+  296 |           { __t == __u } -> __boolean_testable;
+      |             ~~~~^~~~~~
+/usr/include/c++/13/concepts:297:17: note: the required expression '(__t != __u)' is invalid
+  297 |           { __t != __u } -> __boolean_testable;
+      |             ~~~~^~~~~~
+/usr/include/c++/13/concepts:298:17: note: the required expression '(__u == __t)' is invalid
+  298 |           { __u == __t } -> __boolean_testable;
+      |             ~~~~^~~~~~
+/usr/include/c++/13/concepts:299:17: note: the required expression '(__u != __t)' is invalid
+  299 |           { __u != __t } -> __boolean_testable;
+      |             ~~~~^~~~~~
+cc1plus: note: set '-fconcepts-diagnostics-depth=' to at least 2 for more detail
+##### C: use-after-free (AddressSanitizer)
+=================================================================
+==1219==ERROR: AddressSanitizer: heap-use-after-free on address 0x502000000010 at pc 0x561e425b52e7 bp 0x7ffde40a8a90 sp 0x7ffde40a8a80
+READ of size 4 at 0x502000000010 thread T0
+    #0 0x561e425b52e6 in main linguagem-historica/ponteiros/ub_dangling.c:11
+    #1 0x7ff4ed62a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: 8cebda42d140fc2b09639f8b13a5d5f2e617ef09)
+    #2 0x7ff4ed62a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: 8cebda42d140fc2b09639f8b13a5d5f2e617ef09)
+    #3 0x561e425b5184 in _start (/tmp/ub1+0x1184) (BuildId: 47fd26b04aec6ba4daf17df7538b9bdc34770f7f)
+
+0x502000000010 is located 0 bytes inside of 4-byte region [0x502000000010,0x502000000014)
+freed by thread T0 here:
+    #0 0x7ff4edafc4d8 in free ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:52
+    #1 0x561e425b52af in main linguagem-historica/ponteiros/ub_dangling.c:10
+    #2 0x7ff4ed62a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: 8cebda42d140fc2b09639f8b13a5d5f2e617ef09)
+    #3 0x7ff4ed62a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: 8cebda42d140fc2b09639f8b13a5d5f2e617ef09)
+    #4 0x561e425b5184 in _start (/tmp/ub1+0x1184) (BuildId: 47fd26b04aec6ba4daf17df7538b9bdc34770f7f)
+
+previously allocated by thread T0 here:
+    #0 0x7ff4edafd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x561e425b525e in main linguagem-historica/ponteiros/ub_dangling.c:8
+    #2 0x7ff4ed62a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: 8cebda42d140fc2b09639f8b13a5d5f2e617ef09)
+    #3 0x7ff4ed62a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: 8cebda42d140fc2b09639f8b13a5d5f2e617ef09)
+    #4 0x561e425b5184 in _start (/tmp/ub1+0x1184) (BuildId: 47fd26b04aec6ba4daf17df7538b9bdc34770f7f)
+
+SUMMARY: AddressSanitizer: heap-use-after-free linguagem-historica/ponteiros/ub_dangling.c:11 in main
+Shadow bytes around the buggy address:
+  0x501ffffffd80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x501ffffffe00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x501ffffffe80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x501fffffff00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x501fffffff80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+=>0x502000000000: fa fa[fd]fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000080: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000100: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000180: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000200: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x502000000280: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==1219==ABORTING
+##### C: vazamento de memoria (LeakSanitizer)
+
+=================================================================
+==1227==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 400 byte(s) in 1 object(s) allocated from:
+    #0 0x7f5b938fd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x56366b1571be in main linguagem-historica/memoria/ub_leak.c:6
+    #2 0x7f5b9342a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: 8cebda42d140fc2b09639f8b13a5d5f2e617ef09)
+    #3 0x7f5b9342a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: 8cebda42d140fc2b09639f8b13a5d5f2e617ef09)
+    #4 0x56366b1570e4 in _start (/tmp/ub2+0x10e4) (BuildId: 7242a85061184a11de3f0c01675dbb8969fb598e)
+
+SUMMARY: AddressSanitizer: 400 byte(s) leaked in 1 allocation(s).

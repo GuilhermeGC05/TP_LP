@@ -1,0 +1,13 @@
+pilha @0x7ffc10380ee8 | heap @0x55a134ac52b0
+Escopo interno (RAII):
+  + construiu A
+  + construiu B
+  ... usando A e B
+  - destruiu  B
+  - destruiu  A
+Fim do escopo: nada de free manual.
+  + construiu compartilhado
+  use_count = 2
+  use_count = 1
+vector size=10, capacity>=10
+  - destruiu  compartilhado

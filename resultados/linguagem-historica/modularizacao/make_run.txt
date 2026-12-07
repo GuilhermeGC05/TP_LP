@@ -1,0 +1,5 @@
+mat_soma(2,3)=5 mat_quadrado(4)=16 geo_area_quadrado(5)=25
+--- simbolos de matematica.o (T = exportado, t = interno/static) ---
+000000000000002f T mat_quadrado
+0000000000000017 T mat_soma
+0000000000000000 t multiplica
